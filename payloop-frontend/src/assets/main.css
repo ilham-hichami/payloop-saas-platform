@@ -1,0 +1,95 @@
+/* =====================================================
+   THEME VARIABLES — LIGHT (default)
+===================================================== */
+:root {
+  /* Backgrounds */
+  --bg-primary:     #f8f8fb;
+  --bg-secondary:   #ffffff;
+  --bg-tertiary:    #faf9ff;
+  --bg-hover:       #f5f0ff;
+
+  /* Text */
+  --text-primary:   #172033;
+  --text-secondary: #6b7280;
+  --text-muted:     #9ca3af;
+
+  /* Borders */
+  --border-color:   #e9e7ef;
+  --border-light:   #f0eef4;
+
+  /* Accent (violet) */
+  --accent:         #7c3aed;
+  --accent-light:   #9147ff;
+  --accent-bg:      #f5f0ff;
+  --accent-border:  #e9ddff;
+
+  /* Status */
+  --success-bg:     #dcfce7;
+  --success-text:   #15803d;
+  --warning-bg:     #fef3c7;
+  --warning-text:   #b45309;
+  --danger-bg:      #fee2e2;
+  --danger-text:    #b91c1c;
+}
+
+/* =====================================================
+   DARK MODE
+===================================================== */
+[data-theme="dark"] {
+  /* Backgrounds */
+  --bg-primary:     #0f172a;
+  --bg-secondary:   #1e293b;
+  --bg-tertiary:    #334155;
+  --bg-hover:       #2d3a52;
+
+  /* Text */
+  --text-primary:   #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted:     #64748b;
+
+  /* Borders */
+  --border-color:   #334155;
+  --border-light:   #2d3a52;
+
+  /* Accent */
+  --accent:         #a78bfa;
+  --accent-light:   #c4b5fd;
+  --accent-bg:      #2d2640;
+  --accent-border:  #4c1d95;
+
+  /* Status */
+  --success-bg:     #064e3b;
+  --success-text:   #6ee7b7;
+  --warning-bg:     #78350f;
+  --warning-text:   #fcd34d;
+  --danger-bg:      #7f1d1d;
+  --danger-text:    #fca5a5;
+}
+
+/* =====================================================
+   GLOBAL
+===================================================== */
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
