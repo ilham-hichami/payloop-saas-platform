@@ -20,9 +20,9 @@ echo "1. Creation du client...\n";
 
 $client = Client::create([
     'company_id' => 2,
-    'first_name' => 'Ilham',
-    'last_name' => 'Hichami',
-    'email' => 'ilyhichami@gmail.com',
+    'first_name' => 'ranim',
+    'last_name' => 'elmossaoui',
+    'email' => 'elmo.ranim@gmail.com',
     'phone' => '+212612345678',
     'cin' => 'AB123456',
     'birth_date' => '1990-05-15',
